@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Welcome</title>
+
+<style>
+
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #101223;
+}
+
+.container {
+  background: #1a1c30;
+  padding: 50px 60px;
+  border-radius: 20px;
+  text-align: center;
+  width: 500px;
+  max-width: 90%;
+  box-sizing: border-box;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.5);
+  border: 1px solid #272a45;
+}
+
+h1 {
+  color: #a28cff;
+  font-size: 38px;
+  margin-top: 0;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+p {
+  color: #9ba1cc;
+  font-size: 16px;
+  margin-bottom: 30px;
+}
+
+input {
+  width: 100%;
+  padding: 16px 20px;
+  margin-bottom: 20px;
+  background: #131424;
+  border: 1px solid #272a45;
+  border-radius: 12px;
+  font-size: 16px;
+  color: white;
+  box-sizing: border-box;
+  outline: none;
+  transition: 0.3s;
+}
+
+input::placeholder {
+  color: #61688f;
+}
+
+input:focus {
+  border-color: #635bff;
+}
+
+button {
+  width: 100%;
+  padding: 16px;
+  background: #635bff;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  box-sizing: border-box;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #524ac4;
+  transform: scale(1.02);
+}
+
+</style>
+</head>
+
+<body>
+  <div class="container">
+    <h1>Welcome</h1>
+    <p>Please enter your name to receive a greeting.</p>
+    <form action="/submit" method="POST">
+      <input type="text" name="name" placeholder="Enter your name" required>
+      <button type="submit">Get Greeting</button>
+    </form>
+  </div>
+</body>
+</html>
